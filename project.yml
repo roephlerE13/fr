@@ -33,6 +33,8 @@ targets:
     sources:
       - path: Sources
       - path: Resources
+      - path: Game
+        type: folder  # thư mục tham chiếu: chép nguyên Game/ vào app
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.example.appname
@@ -40,9 +42,10 @@ targets:
         TARGETED_DEVICE_FAMILY: "1" # iPhone
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
-        INFOPLIST_KEY_CFBundleDisplayName: "AppName"
+        INFOPLIST_KEY_CFBundleDisplayName: "Hắc Lâm"
         INFOPLIST_KEY_UILaunchScreen_Generation: "YES"
-        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown"
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        INFOPLIST_KEY_UIStatusBarHidden: "YES"
 
   AppNameTests:
     type: bundle.unit-test
